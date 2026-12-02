@@ -2,16 +2,24 @@
   "manifest_version": 3,
   "name": "Crunchy PiP",
   "description": "Re-enables Picture-in-Picture on Crunchyroll. No tracking, no network requests.",
-  "version": "0.1.0",
-  "permissions": ["scripting"],
-  "host_permissions": ["*://*.crunchyroll.com/*"],
+  "version": "0.2.0",
+  "permissions": [
+    "scripting"
+  ],
+  "host_permissions": [
+    "*://*.crunchyroll.com/*"
+  ],
   "background": {
     "service_worker": "src/background.js"
   },
   "content_scripts": [
     {
-      "matches": ["*://*.crunchyroll.com/*"],
-      "js": ["src/unlock.js"],
+      "matches": [
+        "*://*.crunchyroll.com/*"
+      ],
+      "js": [
+        "src/unlock.js"
+      ],
       "run_at": "document_start",
       "all_frames": true,
       "match_origin_as_fallback": true
@@ -27,7 +35,9 @@
   },
   "commands": {
     "_execute_action": {
-      "suggested_key": { "default": "Alt+Shift+P" }
+      "suggested_key": {
+        "default": "Alt+Shift+P"
+      }
     }
   },
   "icons": {
