@@ -1,0 +1,32 @@
+{
+  "name": "crunchy-pip",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Re-enables Picture-in-Picture on Crunchyroll. No tracking, no network requests.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "lint": "eslint .",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:e2e": "playwright test",
+    "build": "node scripts/build.mjs",
+    "privacy": "PRIVACY_PATTERNS_FILE=docs/internal/privacy-patterns.txt bash scripts/ci/privacy-check.sh",
+    "verify": "npm run lint && npm test && npm run build && npm run test:e2e",
+    "prepare": "node scripts/install-git-hooks.mjs"
+  },
+  "devDependencies": {
+    "@commitlint/cli": "^21.3.0",
+    "@commitlint/config-conventional": "^21.3.0",
+    "@eslint/js": "^10.0.1",
+    "@playwright/test": "^1.65.2",
+    "eslint": "^10.16.0",
+    "globals": "^17.15.0",
+    "jsdom": "^29.1.1",
+    "lefthook": "^2.2.4",
+    "vitest": "^5.1.2"
+  }
+}

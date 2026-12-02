@@ -31,7 +31,8 @@ function togglePictureInPicture() {
 
   if (!video) return;
 
-  video.disablePictureInPicture = false;
+  // Same unlock as src/unlock.js, in case the player re-applied the flag just now.
+  video.removeAttribute('disablepictureinpicture');
   video.requestPictureInPicture().catch((error) => {
     console.warn('[crunchy-pip] requestPictureInPicture failed:', error);
   });
