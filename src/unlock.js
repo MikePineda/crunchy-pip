@@ -4,9 +4,11 @@
 (() => {
   const ATTRIBUTE = 'disablepictureinpicture';
 
+  // Removing the attribute also resets the reflected `disablePictureInPicture`
+  // property. The removal fires one more attribute mutation, which is a no-op.
   const unlock = (element) => {
-    if (element instanceof HTMLVideoElement && element.disablePictureInPicture) {
-      element.disablePictureInPicture = false;
+    if (element instanceof HTMLVideoElement && element.hasAttribute(ATTRIBUTE)) {
+      element.removeAttribute(ATTRIBUTE);
     }
   };
 
