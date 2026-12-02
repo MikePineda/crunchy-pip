@@ -1,3 +1,6 @@
+# Minor and patch updates are grouped and merged automatically once CI passes
+# (see workflows/dependabot-auto-merge.yml). Major updates get their own PR
+# and wait for a human review.
 version: 2
 updates:
   - package-ecosystem: npm
@@ -5,13 +8,18 @@ updates:
     schedule:
       interval: weekly
     groups:
-      dev-dependencies:
-        dependency-type: development
+      npm-minor-patch:
+        update-types: [minor, patch]
     commit-message:
       prefix: build
   - package-ecosystem: github-actions
     directory: /
     schedule:
       interval: weekly
+    # One PR for all actions, so paired actions such as codeql-action/init and
+    # codeql-action/analyze always move together.
+    groups:
+      github-actions:
+        patterns: ['*']
     commit-message:
       prefix: ci
