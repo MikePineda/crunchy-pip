@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "Crunchy PiP",
   "description": "Re-enables Picture-in-Picture on Crunchyroll. No tracking, no network requests.",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "permissions": [
     "scripting"
   ],
