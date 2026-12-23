@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.1](https://github.com/MikePineda/crunchy-pip/compare/v0.2.0...v0.2.1) (2026-12-02)
+
+
+### Dependencies
+
+* Bump jsdom from 29.1.1 to 31.0.1 ([5cb01e4](https://github.com/MikePineda/crunchy-pip/commit/5cb01e4f5c2b272dcec5b6c0ba097a3616befb96))
+
 ## [0.2.0](https://github.com/MikePineda/crunchy-pip/compare/v0.1.0...v0.2.0) (2026-12-02)
 
 

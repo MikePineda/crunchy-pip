@@ -1,6 +1,6 @@
 {
   "name": "crunchy-pip",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "private": true,
   "description": "Re-enables Picture-in-Picture on Crunchyroll. No tracking, no network requests.",
   "license": "MIT",
